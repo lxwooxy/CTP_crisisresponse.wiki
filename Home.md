@@ -5,7 +5,14 @@ We're Hunter College Computer Science students working on a data science project
 In this team: Georgina Woo, Tedd Lee, Aaleia Fernando
 
 # The Spiel
-## Analyzing 911/311 service calls
+## Analyzing 911/311 service calls 
+:iphone:
+:phone:
+:telephone:
+:telephone_receiver:
+:police_car:
+:oncoming_police_car:
+
 * Analyzing the data of service calls based on time of day, location, time of year
 * Training a model that predicts the class, type, and needs of an incoming call.
 * (Further Study) How do other environmental factors affect the many different crises faced in NYC?
@@ -17,7 +24,7 @@ This model could potentially help first responders and call operators, if we get
 * Georgina:
   * AI/ML/Coding person (Python or C++)
   * Setting team goals and deadlines
-  * Documentation and Presentation :sparkles: person
+  * Documentation and Presentation :sparkles:
 * Tedd:
   * TBD
 * Aaleia:
