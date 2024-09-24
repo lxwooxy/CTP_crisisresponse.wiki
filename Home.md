@@ -12,3 +12,6 @@ This model could potentially help first responders and call operators, if we get
 ### The Data
 * [911 calls](https://data.cityofnewyork.us/Public-Safety/NYPD-Calls-for-Service-Year-to-Date-/n2zq-pubd/about_data)
 * [311 calls](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9/about_data)
+
+### Video tutorials we think would help:
+* https://www.youtube.com/watch?v=mozBidd58VQ (Georgina)
