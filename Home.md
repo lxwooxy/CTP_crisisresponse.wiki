@@ -2,7 +2,7 @@ Welcome to the Crisis Response wiki!
 
 We're Hunter College Computer Science students working on a data science project together through CUNY Tech Prep 2024.
 
-In this team: Georgina Woo, Tedd Lee, Aaleia Fernando
+In this team: [Georgina Woo](https://github.com/lxwooxy), [Tedd Lee](https://github.com/aGreenCat), [Aaleia Fernando](https://github.com/Aaleia)
 
 # The Spiel
 ## Analyzing 911/311 service calls :phone::rotating_light:
