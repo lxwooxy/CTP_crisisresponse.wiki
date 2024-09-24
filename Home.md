@@ -20,3 +20,7 @@ This model could potentially help first responders and call operators, if we get
 
 ### Video tutorials we think would help:
 * https://www.youtube.com/watch?v=mozBidd58VQ (Georgina)
+* 
+* 
+
+### Schedule/Task Outline:
