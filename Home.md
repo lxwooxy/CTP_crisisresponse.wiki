@@ -19,7 +19,9 @@ This model could potentially help first responders and call operators, if we get
   * Setting team goals and deadlines
   * Documentation and Presentation person
 * Tedd:
+  * 
 * Aaleia:
+  * 
 
 ### The Data
 * [911 calls](https://data.cityofnewyork.us/Public-Safety/NYPD-Calls-for-Service-Year-to-Date-/n2zq-pubd/about_data)
