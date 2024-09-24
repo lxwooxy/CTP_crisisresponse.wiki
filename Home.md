@@ -28,9 +28,9 @@ This model could potentially help first responders and call operators, if we get
 
 ## Schedule/Task Outline:
 ### Data cleaning and preprocessing
-[ ] Hunt down datasets that are directly related to our project ideas
-[ ] Find additional datasets that might be useful or add useful insights to our analysis
-[ ] Get familiar with how the raw data might break things.
+* [ ] Hunt down datasets that are directly related to our project ideas
+* [ ] Find additional datasets that might be useful or add useful insights to our analysis
+* [ ] Get familiar with how the raw data might break things.
 
 ### Exploratory data analysis
 ### Feature selection
