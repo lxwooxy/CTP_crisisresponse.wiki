@@ -4,6 +4,9 @@ We're Hunter College Computer Science students working on a data science project
 
 In this team: [Georgina Woo](https://github.com/lxwooxy), [Tedd Lee](https://github.com/aGreenCat), [Aaleia Fernando](https://github.com/Aaleia)
 
+![Views](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/lxwooxy/CTP_crisisresponse/wiki&title=Wiki%20Views&style=plastic&color=blue)
+
+
 # The Spiel
 ## Analyzing 911/311 service calls :phone::rotating_light:
 
