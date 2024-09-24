@@ -5,13 +5,7 @@ We're Hunter College Computer Science students working on a data science project
 In this team: Georgina Woo, Tedd Lee, Aaleia Fernando
 
 # The Spiel
-## Analyzing 911/311 service calls 
-:iphone:
-:phone:
-:telephone:
-:telephone_receiver:
-:police_car:
-:oncoming_police_car:
+## Analyzing 911/311 service calls :phone::rotating_light:
 
 * Analyzing the data of service calls based on time of day, location, time of year
 * Training a model that predicts the class, type, and needs of an incoming call.
