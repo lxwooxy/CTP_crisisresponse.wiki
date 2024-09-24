@@ -11,7 +11,7 @@ In this team: Georgina Woo, Tedd Lee, Aaleia Fernando
 * (Further Study) How do other environmental factors affect the many different crises faced in NYC?
 
 ### Why? 
-This model could potentially help first responders and call operators, if we get an idea of what to expect from a call based on location and time, we can deploy the appropriate services even quicker, or ensure we have enough resources to deal with an expected influx of certain calls. Furthermore, we want to explore if there is data to support statements relating weather and environmental factors to issues such as crime. For example, it is commonly stated that the summer heat leads to an increase in crime rates. While correlation != causation, it would be interesting to see if such statements are substantiated by the data.
+This model could potentially help first responders and call operators, if we get an idea of what to expect from a call based on location and time, we can deploy the appropriate services even quicker, or ensure we have enough resources to deal with an expected influx of certain calls. Furthermore, we want to explore if there is data to support statements relating weather and environmental factors to issues such as crime. For example, it is commonly stated that the summer heat leads to an increase in crime rates, or if poor weather correlates with less crime and more accidents. While correlation != causation, it would be interesting to see if such statements are substantiated by the data.
 
 ### Team member responsibilities:
 * Georgina: AI/ML/Coding person (Python or C++), setting team goals and deadlines
