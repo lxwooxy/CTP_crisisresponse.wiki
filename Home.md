@@ -13,7 +13,7 @@ In this team: Georgina Woo, Tedd Lee, Aaleia Fernando
 This model could potentially help first responders and call operators, if we get an idea of what to expect from a call based on location and time, we can deploy the appropriate services even quicker, or ensure we have enough resources to deal with an expected influx of certain calls.
 
 ### Team member responsibilities:
-* Georgina: AI/ML/Coding person (Python), setting team goals and deadlines
+* Georgina: AI/ML/Coding person (Python or C++), setting team goals and deadlines
 * Tedd:
 * Aaleia:
 
@@ -32,8 +32,12 @@ This model could potentially help first responders and call operators, if we get
 * [ ] Find additional datasets that might be useful or add useful insights to our analysis
 * [ ] Get familiar with how the raw data might break things.
 
-### Exploratory data analysis
+### Data analysis
+* [ ] Initial glances at trends and outliers
+* [ ] Data visualization
+
 ### Feature selection
+* [ ] Identify features to be used in training our model
 ### Model building
 ### Model evaluation
 
