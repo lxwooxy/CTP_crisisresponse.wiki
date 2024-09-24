@@ -57,6 +57,8 @@ This model could potentially help first responders and call operators, if we get
 * [ ] Potentially supplement with an unsupervised model to find patterns in external data
 
 ### Model evaluation
-### Presenting our findings
 
+### Presenting our findings
+* [ ] Data visualization showing any interesting insights
+* [ ] Potential frontend for a streamlined overview of our results
 
