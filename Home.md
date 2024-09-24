@@ -62,3 +62,14 @@ This model could potentially help first responders and call operators, if we get
 * [ ] Data visualization showing any interesting insights
 * [ ] Potential frontend for a streamlined overview of our results
 
+## Potential Challenges:
+### Data
+* Locating datasets that are extensive enough for classification
+* Combining different datasets to incorporate new features (e.g. weather)
+
+### Modeling
+* Handling high or low complexity in the data, risk of overfitting
+
+### Insights
+* Being able to present some significant findings
+* Expanding on our idea as needed
