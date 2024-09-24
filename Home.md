@@ -2,7 +2,7 @@ Welcome to the CTP_crisisresponse wiki!
 In this team: Georgina Woo, Tedd Lee, Aaleia Fernando
 
 # The Spiel
-911/311 service calls
+## Analyzing 911/311 service calls
 * Analyzing the data of service calls based on time of day, location, time of year
 * Training a model that predicts the class, type, and needs of an incoming call.
 
