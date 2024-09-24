@@ -51,7 +51,11 @@ This model could potentially help first responders and call operators, if we get
 
 ### Feature selection
 * [ ] Identify features to be used in training our model
+
 ### Model building
+* [ ] Develop a classification model to predict the class of a call
+* [ ] Potentially supplement with an unsupervised model to find patterns in external data
+
 ### Model evaluation
 ### Presenting our findings
 
