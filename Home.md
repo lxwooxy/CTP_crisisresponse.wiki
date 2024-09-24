@@ -15,7 +15,9 @@ This model could potentially help first responders and call operators, if we get
 
 ### Team member responsibilities:
 * Georgina:
-> AI/ML/Coding person (Python or C++), setting team goals and deadlines
+  * AI/ML/Coding person (Python or C++)
+  * Setting team goals and deadlines
+  * Documentation and Presentation person
 * Tedd:
 * Aaleia:
 
