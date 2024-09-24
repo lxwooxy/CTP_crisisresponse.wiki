@@ -1,4 +1,5 @@
 Welcome to the CTP_crisisresponse wiki!
+
 We're Hunter College Computer Science students working on a data science project together!
 In this team: Georgina Woo, Tedd Lee, Aaleia Fernando
 
