@@ -23,4 +23,10 @@ This model could potentially help first responders and call operators, if we get
 * 
 * 
 
-### Schedule/Task Outline:
+## Schedule/Task Outline:
+### Data cleaning and preprocessing
+### Exploratory data analysis
+### Feature selection
+### Model building
+### Model evaluation
+
