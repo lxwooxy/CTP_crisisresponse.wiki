@@ -2,9 +2,7 @@ Welcome to the Crisis Response wiki!
 
 We're Hunter College Computer Science students working on a data science project together through CUNY Tech Prep 2024.
 
-In this team: [Georgina Woo](https://github.com/lxwooxy), [Tedd Lee](https://github.com/aGreenCat), [Aaleia Fernando](https://github.com/Aaleia)
-
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Flxwooxy%2FCTP_crisisresponse%2Fwiki&count_bg=%23B639FF&title_bg=%236E7EF1&icon=awesomelists.svg&icon_color=%23000000&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
+In this team: Georgina Woo, Tedd Lee, Aaleia Fernando
 
 # Weekly Update:
 ### OCT 9-15
@@ -13,6 +11,7 @@ In this team: [Georgina Woo](https://github.com/lxwooxy), [Tedd Lee](https://git
 * [ ] Look at data
 * [ ] Do some visualization or find out what's messy about it
 * [ ] + bonus ideation
+* [ ] MVP
 
 # The Spiel
 ## Analyzing 911/311 service calls :phone::rotating_light:
@@ -47,6 +46,11 @@ This model could potentially help first responders and call operators, if we get
 * [How to Build a Data Pipeline](https://youtu.be/hKv70zftW-Y?si=CpZzFRkK_2CEemNN) (Tedd)
 * [End To End Machine Learning | Classification & Regression](https://www.youtube.com/watch?v=ocse1X_rtSI) (Aaleia)
 
+## MVP
+The minimum viable product for this would be a data visualization project of the various crises in NYC over the past years. We can display the top crises by location, time of day, year, and combine that visualization with data of weather and location specific factors at the same time.
+
+The goal for the full project is to develop a classification model that decides what type of crisis an incoming call may be about, and what kind of emergency or non emergency services will be required.
+
 ## Schedule/Task Outline:
 ### Data cleaning and preprocessing
 * [ ] Hunt down datasets that are directly related to our project ideas
@@ -59,25 +63,8 @@ This model could potentially help first responders and call operators, if we get
 
 ### Feature selection
 * [ ] Identify features to be used in training our model
-
 ### Model building
-* [ ] Develop a classification model to predict the class of a call
-* [ ] Potentially supplement with an unsupervised model to find patterns in external data
-
 ### Model evaluation
-
 ### Presenting our findings
-* [ ] Data visualization showing any interesting insights
-* [ ] Potential frontend for a streamlined overview of our results
 
-## Potential Challenges:
-### Data
-* Locating datasets that are extensive enough for classification
-* Combining different datasets to incorporate new features (e.g. weather)
 
-### Modeling
-* Handling high or low complexity in the data, risk of overfitting
-
-### Insights
-* Being able to present some significant findings
-* Expanding on our idea as needed
