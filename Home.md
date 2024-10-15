@@ -6,6 +6,14 @@ In this team: [Georgina Woo](https://github.com/lxwooxy), [Tedd Lee](https://git
 
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Flxwooxy%2FCTP_crisisresponse%2Fwiki&count_bg=%23B639FF&title_bg=%236E7EF1&icon=awesomelists.svg&icon_color=%23000000&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 
+# Weekly Update:
+### OCT 9-15
+
+* [ ] Download the data
+* [ ] Look at data
+* [ ] Do some visualization or find out what's messy about it
+* [ ] + bonus ideation
+
 # The Spiel
 ## Analyzing 911/311 service calls :phone::rotating_light:
 
