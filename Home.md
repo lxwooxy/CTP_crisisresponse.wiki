@@ -4,6 +4,8 @@ We're Hunter College Computer Science students working on a data science project
 
 In this team: Georgina Woo, Tedd Lee, Aaleia Fernando
 
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Flxwooxy%2FCTP_crisisresponse%2Fwiki&count_bg=%23B639FF&title_bg=%236E7EF1&icon=awesomelists.svg&icon_color=%23000000&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
+
 # Weekly Update:
 ### OCT 9-15
 
